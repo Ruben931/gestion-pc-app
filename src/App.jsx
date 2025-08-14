@@ -262,7 +262,7 @@ function App() {
         </div>
 
         {/* Sidebar avec effet de verre */}
-        <aside className={`fixed top-0 left-0 h-screen w-72 lg:w-80 xl:w-72 bg-dark-100/80 border-r border-primary-500/20 p-4 lg:p-8 flex flex-col z-10 transform transition-transform duration-300 hover:translate-x-1 ${
+        <aside className={`fixed top-0 left-0 h-screen w-72 lg:w-80 xl:w-72 bg-dark-100/80 border-r border-primary-500/20 p-4 lg:p-8 flex flex-col z-30 transform transition-transform duration-300 hover:translate-x-1 ${
           sidebarOpen ? 'translate-x-0' : '-translate-x-full lg:translate-x-0'
         }`}>
           <div className="flex flex-col items-center mb-8 relative group">
@@ -310,7 +310,7 @@ function App() {
         {/* Bouton hamburger pour mobile */}
         <button
           onClick={() => setSidebarOpen(!sidebarOpen)}
-          className="fixed top-4 left-4 lg:hidden z-20 p-2 bg-dark-100/80 border border-primary-500/30 rounded-lg text-primary-400 hover:bg-primary-500/20 transition-all"
+          className="fixed top-4 left-4 lg:hidden z-40 p-2 bg-dark-100/80 border border-primary-500/30 rounded-lg text-primary-400 hover:bg-primary-500/20 transition-all"
         >
           <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 6h16M4 12h16M4 18h16" />
@@ -320,7 +320,7 @@ function App() {
         {/* Overlay pour fermer la sidebar sur mobile */}
         {sidebarOpen && (
           <div 
-            className="fixed inset-0 bg-black/50 z-10 lg:hidden"
+            className="fixed inset-0 bg-black/50 z-20 lg:hidden"
             onClick={() => setSidebarOpen(false)}
           />
         )}
