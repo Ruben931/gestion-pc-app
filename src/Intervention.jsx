@@ -207,7 +207,7 @@ const Intervention = ({ pcs, setPcs, stock, setStock }) => {
                   <p className="text-sm text-gray-400">{pc.ip}</p>
                   <div className="text-xs text-gray-400 mt-1">Dernière vue : {pc.lastSeen}</div>
                   {/* Champs prix et bénéfice */}
-                  <div className="grid grid-cols-2 gap-4 mt-2">
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-2">
                     <div>
                       <label className="block text-xs text-gray-400 mb-1">Prix initial (€)</label>
                       <input

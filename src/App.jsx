@@ -1,5 +1,4 @@
  import './theme-dark.css';
-import './mobile.css';
 import GestionPC from './GestionPC';
 import Intervention from './Intervention';
 import { useState, useEffect } from 'react';

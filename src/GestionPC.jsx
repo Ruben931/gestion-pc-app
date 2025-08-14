@@ -259,7 +259,7 @@ const GestionPC = ({ pcs, setPcs }) => {
                   setSelectedPC({ ...pc, lastSeen: "À l'instant" });
                 }
               }}
-              className={`relative bg-dark-100/60 rounded-2xl ${borderColor} border-2 p-6 cursor-pointer transition-all duration-300 hover:scale-[1.03] hover:shadow-glow-xl group shadow-lg shadow-primary-500/10 animate-fade-in-down overflow-hidden`}
+              className={`relative bg-dark-100/60 rounded-2xl ${borderColor} border-2 p-6 cursor-pointer transition-all duration-300 md:hover:scale-[1.03] md:hover:shadow-glow-xl group shadow-lg shadow-primary-500/10 animate-fade-in-down overflow-hidden`}
               style={{ animationDelay: `${idx * 0.07}s` }}
             >
               {isSelectionMode && (
@@ -438,9 +438,9 @@ const GestionPC = ({ pcs, setPcs }) => {
 
       {/* Modal de détails */}
       {selectedPC && (
-        <div className="fixed inset-0 z-50 flex items-start justify-center pt-20">
+        <div className="fixed inset-0 z-50 flex items-start justify-center pt-6 sm:pt-20 px-4">
           <div className="fixed inset-0 bg-black/50 backdrop-blur-sm" />
-          <div className="bg-dark-100/90 rounded-2xl border border-primary-500/20 p-6 w-full max-w-lg transform transition-all duration-300 scale-100 shadow-2xl shadow-primary-500/20 animate-scale-in z-10 relative max-h-[80vh] overflow-y-auto">
+          <div className="bg-dark-100/90 rounded-2xl border border-primary-500/20 p-4 sm:p-6 w-full max-w-lg transform transition-all duration-300 scale-100 shadow-2xl shadow-primary-500/20 animate-scale-in z-10 relative max-h-[85vh] overflow-y-auto">
             <div className="flex items-center justify-between mb-6 sticky top-0 bg-dark-100/90 py-2">
               <div>
                 <h2 className="text-2xl font-bold text-white">{selectedPC.nom}</h2>
@@ -605,9 +605,9 @@ const GestionPC = ({ pcs, setPcs }) => {
 
       {/* Modal d'ajout */}
       {isAdding && (
-        <div className="fixed inset-0 z-50 flex items-start justify-center pt-20">
+        <div className="fixed inset-0 z-50 flex items-start justify-center pt-6 sm:pt-20 px-4">
           <div className="fixed inset-0 bg-black/50 backdrop-blur-sm" />
-          <div className="bg-dark-100/90 rounded-2xl border border-primary-500/20 p-6 w-full max-w-lg transform transition-all duration-300 scale-100 shadow-2xl shadow-primary-500/20 animate-scale-in z-10 relative max-h-[80vh] overflow-y-auto">
+          <div className="bg-dark-100/90 rounded-2xl border border-primary-500/20 p-4 sm:p-6 w-full max-w-lg transform transition-all duration-300 scale-100 shadow-2xl shadow-primary-500/20 animate-scale-in z-10 relative max-h-[85vh] overflow-y-auto">
             <div className="flex items-center justify-between mb-6 sticky top-0 bg-dark-100/90 py-2">
               <h2 className="text-2xl font-bold text-white">Ajouter un PC</h2>
               <button
@@ -626,11 +626,9 @@ const GestionPC = ({ pcs, setPcs }) => {
                     image: ''
                   });
                 }}
-                className="p-2 hover:bg-dark-200/50 rounded-lg transition-colors"
+                className="text-gray-400 hover:text-white"
               >
-                <svg className="w-5 h-5 text-gray-400" fill="none" viewBox="0 0 24 24">
-                  <path d="M6 18L18 6M6 6l12 12" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
-                </svg>
+                ✕
               </button>
             </div>
             <form onSubmit={handleAddPC} className="space-y-4">

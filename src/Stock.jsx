@@ -342,7 +342,7 @@ const Stock = ({ stock, setStock, categories }) => {
       {piecesUtilisees.length > 0 && (
         <div className="space-y-2">
           <h3 className="text-xl font-bold text-yellow-400 mt-8 mb-2">Pièce maintenance utilisée</h3>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 lg:gap-6">
             {piecesUtilisees.map((comp, idx) => (
               <div key={comp.id} className="bg-dark-100/60 rounded-xl border border-primary-500/30 p-5 shadow-lg shadow-primary-500/10 animate-fade-in-down" style={{ animationDelay: `${idx * 0.07}s` }}>
                 <div className="mb-2 flex items-center gap-2">
