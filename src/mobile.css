@@ -1,0 +1,72 @@
+/* Styles mobiles spécifiques */
+
+/* Masquer les effets hover sur mobile */
+@media (max-width: 1024px) {
+  .hover\\:scale-\\[1\\.01\\]:hover {
+    transform: none !important;
+  }
+  
+  .hover\\:translate-x-1:hover {
+    transform: none !important;
+  }
+  
+  .hover\\:scale-105:hover {
+    transform: none !important;
+  }
+  
+  .hover\\:rotate-180:hover {
+    transform: none !important;
+  }
+  
+  .hover\\:rotate-90:hover {
+    transform: none !important;
+  }
+}
+
+/* Ajustements pour très petits écrans */
+@media (max-width: 640px) {
+  .text-2xl {
+    font-size: 1.5rem !important;
+    line-height: 2rem !important;
+  }
+  
+  .text-xl {
+    font-size: 1.25rem !important;
+    line-height: 1.75rem !important;
+  }
+  
+  .p-8 {
+    padding: 1.5rem !important;
+  }
+  
+  .gap-6 {
+    gap: 1rem !important;
+  }
+  
+  .gap-8 {
+    gap: 1.5rem !important;
+  }
+}
+
+/* Optimisations pour les modals sur mobile */
+@media (max-width: 640px) {
+  .max-w-md {
+    max-width: calc(100vw - 2rem) !important;
+    margin: 0 1rem !important;
+  }
+  
+  .p-6 {
+    padding: 1rem !important;
+  }
+}
+
+/* Ajustements pour la sidebar mobile */
+@media (max-width: 1024px) {
+  .sidebar-mobile-open {
+    transform: translateX(0) !important;
+  }
+  
+  .sidebar-mobile-closed {
+    transform: translateX(-100%) !important;
+  }
+} 
